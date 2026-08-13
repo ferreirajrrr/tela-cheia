@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tela Cheia — dicas de Windows e jogos</title>
+  <meta name="description" content="Dicas testadas de Windows, lançamentos e o melhor dos jogos clássicos com emuladores confiáveis.">
+
+  <link rel="icon" href="assets/img/favicon.ico">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
+  <link rel="apple-touch-icon" href="assets/img/favicon-180.png">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Tela Cheia">
+  <meta property="og:description" content="Seu PC rápido, seu jogo rodando redondo.">
+  <meta property="og:image" content="assets/img/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <header id="tc-header">
+    <div class="tc-container">
+      <a href="index.html" id="tc-logo">&gt;_<span id="tc-cursor">|</span> tela cheia</a>
+      <nav id="tc-nav">
+        <a href="index.html" class="active">início</a>
+        <a href="windows.html">windows</a>
+        <a href="jogos.html">jogos</a>
+      </nav>
+      <div style="display:flex; align-items:center; gap:10px;">
+        <div id="tc-ip">seu ip: carregando...</div>
+        <button id="tc-theme-btn">modo claro</button>
+      </div>
+    </div>
+  </header>
+
+  <section id="tc-hero">
+    <div class="tc-pixel" style="left: 6%; animation-delay: 0s;"></div>
+    <div class="tc-pixel" style="left: 20%; animation-delay: 1.3s;"></div>
+    <div class="tc-pixel" style="left: 38%; animation-delay: 2.6s;"></div>
+    <div class="tc-pixel" style="left: 58%; animation-delay: 0.7s;"></div>
+    <div class="tc-pixel" style="left: 76%; animation-delay: 3.4s;"></div>
+    <div class="tc-pixel" style="left: 90%; animation-delay: 2s;"></div>
+    <div class="tc-container">
+      <p class="prompt">$ bem-vindo</p>
+      <h1>Seu PC rápido, seu jogo rodando redondo</h1>
+      <p class="desc">Dicas testadas de Windows, lançamentos, e o melhor dos jogos clássicos com emuladores confiáveis.</p>
+    </div>
+    <div id="tc-scanline"></div>
+  </section>
+
+  <section id="tc-categories">
+    <div class="tc-container">
+      <a class="tc-cat-card" href="windows.html">
+        <div class="tc-cat-title"><span class="dot"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="8" height="8"/><rect x="13" y="4" width="8" height="8"/><rect x="3" y="14" width="8" height="6"/><rect x="13" y="14" width="8" height="6"/></svg></span> Windows</div>
+        <p class="tc-cat-sub">desempenho, instalação, erros</p>
+      </a>
+      <a class="tc-cat-card" href="jogos.html">
+        <div class="tc-cat-title"><span class="dot"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 10c0-2.2 1.8-4 4-4h4c2.2 0 4 1.8 4 4v3c0 2.2-1.8 4-4 4h-.4c-.6 0-1.2-.3-1.6-.8l-.6-.8a2 2 0 0 0-3.2 0l-.6.8c-.4.5-1 .8-1.6.8H10c-2.2 0-4-1.8-4-4v-3z"/><path d="M9 10v3M7.5 11.5h3"/><circle cx="15.5" cy="9.5" r=".9" fill="currentColor" stroke="none"/><circle cx="17.5" cy="11.5" r=".9" fill="currentColor" stroke="none"/></svg></span> Jogos</div>
+        <p class="tc-cat-sub">lançamentos, clássicos, emuladores</p>
+      </a>
+    </div>
+  </section>
+
+  <section id="tc-articles">
+    <div class="tc-container">
+      <div class="tc-article">
+        <div>
+          <p class="title">Windows 10 ou 11: qual instalar em 2026</p>
+          <p class="meta">windows · comparativo</p>
+        </div>
+        <span class="tc-tag tag-tutorial">.tutorial</span>
+      </div>
+      <div class="tc-article">
+        <div>
+          <p class="title">RetroArch: como configurar seu primeiro emulador</p>
+          <p class="meta">jogos · clássicos</p>
+        </div>
+        <span class="tc-tag tag-download">.download</span>
+      </div>
+      <div class="tc-article">
+        <div>
+          <p class="title">Windows travando ao abrir: 5 causas mais comuns</p>
+          <p class="meta">windows · dica rápida</p>
+        </div>
+        <span class="tc-tag tag-dica">.dica</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="tc-checker">
+    <div class="tc-container">
+      <div class="tc-box">
+        <p class="hint">verificação opcional de compatibilidade, roda só quando você clica</p>
+        <button id="tc-check-btn">&gt;_ verificar meu pc</button>
+        <div id="tc-result">
+          <div class="tc-stats">
+            <div class="tc-stat"><p class="label">núcleos</p><p class="value" id="tc-cores">-</p></div>
+            <div class="tc-stat"><p class="label">memória aprox.</p><p class="value" id="tc-mem">-</p></div>
+            <div class="tc-stat"><p class="label">faixa</p><p class="value" id="tc-tier" style="color:var(--accent-green);">-</p></div>
+          </div>
+          <p class="tc-games-label">jogos compatíveis com sua faixa:</p>
+          <ul id="tc-games"></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer id="tc-footer">
+    <div class="tc-container">&gt;_ tela cheia — dicas de windows e jogos</div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/checker.js"></script>
+</body>
+</html>

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Windows — Tela Cheia</title>
+  <meta name="description" content="Dicas de desempenho, instalação e solução de erros do Windows.">
+
+  <link rel="icon" href="assets/img/favicon.ico">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
+  <link rel="apple-touch-icon" href="assets/img/favicon-180.png">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Windows — Tela Cheia">
+  <meta property="og:description" content="Dicas de desempenho, instalação e solução de erros do Windows.">
+  <meta property="og:image" content="assets/img/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <header id="tc-header">
+    <div class="tc-container">
+      <a href="index.html" id="tc-logo">&gt;_<span id="tc-cursor">|</span> tela cheia</a>
+      <nav id="tc-nav">
+        <a href="index.html">início</a>
+        <a href="windows.html" class="active">windows</a>
+        <a href="jogos.html">jogos</a>
+      </nav>
+      <div style="display:flex; align-items:center; gap:10px;">
+        <div id="tc-ip">seu ip: carregando...</div>
+        <button id="tc-theme-btn">modo claro</button>
+      </div>
+    </div>
+  </header>
+
+  <section id="tc-hero">
+    <div class="tc-pixel" style="left: 6%; animation-delay: 0s;"></div>
+    <div class="tc-pixel" style="left: 20%; animation-delay: 1.3s;"></div>
+    <div class="tc-pixel" style="left: 38%; animation-delay: 2.6s;"></div>
+    <div class="tc-pixel" style="left: 58%; animation-delay: 0.7s;"></div>
+    <div class="tc-pixel" style="left: 76%; animation-delay: 3.4s;"></div>
+    <div class="tc-pixel" style="left: 90%; animation-delay: 2s;"></div>
+    <div class="tc-container">
+      <p class="prompt">$ cd windows</p>
+      <h1>Windows</h1>
+      <p class="desc">Desempenho, instalação, drivers e solução de erros.</p>
+    </div>
+    <div id="tc-scanline"></div>
+  </section>
+
+  <!--
+    A partir daqui é só ir colando blocos ".tc-article" (veja o exemplo
+    comentado abaixo) dentro de uma section#tc-articles, e remover a
+    section#tc-empty quando o primeiro post entrar.
+
+    <section id="tc-articles">
+      <div class="tc-container">
+        <div class="tc-article">
+          <div>
+            <p class="title">Título do post</p>
+            <p class="meta">windows · tipo do conteúdo</p>
+          </div>
+          <span class="tc-tag tag-tutorial">.tutorial</span>
+        </div>
+      </div>
+    </section>
+  -->
+
+  <section id="tc-empty">
+    <div class="tc-container">
+      <p class="mono">$ ls windows/</p>
+      <p class="msg">ainda sem posts por aqui. volte em breve.</p>
+    </div>
+  </section>
+
+  <footer id="tc-footer">
+    <div class="tc-container">&gt;_ tela cheia — dicas de windows e jogos</div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
