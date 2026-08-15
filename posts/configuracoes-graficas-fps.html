@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Configurações gráficas pra ganhar FPS sem perder qualidade — Tela Cheia</title>
+  <meta name="description" content="Quais configurações gráficas ajustar primeiro pra ganhar FPS sem deixar o jogo feio.">
+  <link rel="icon" href="../assets/img/favicon.ico">
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/img/favicon-32.png">
+  <link rel="apple-touch-icon" href="../assets/img/favicon-180.png">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Configurações gráficas pra ganhar FPS sem perder qualidade">
+  <meta property="og:description" content="Quais configurações gráficas ajustar primeiro pra ganhar FPS sem deixar o jogo feio.">
+  <meta property="og:image" content="../assets/img/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+  <header id="tc-header">
+    <div class="tc-container">
+      <a href="../index.html" id="tc-logo">&gt;_<span id="tc-cursor">|</span> tela cheia</a>
+      <nav id="tc-nav">
+        <a href="../index.html">início</a>
+        <a href="../windows.html">windows</a>
+        <a href="../jogos.html" class="active">jogos</a>
+      </nav>
+      <div style="display:flex; align-items:center; gap:10px;">
+        <div id="tc-ip">seu ip: carregando...</div>
+        <button id="tc-theme-btn">modo claro</button>
+      </div>
+    </div>
+  </header>
+
+  <section id="tc-post">
+    <div class="tc-container">
+      <a class="tc-back-link" href="../jogos.html">&lt; voltar pra jogos</a>
+      <p class="tc-post-meta">jogos · dica · 4 min de leitura</p>
+      <h1>Configurações gráficas pra ganhar FPS sem perder qualidade</h1>
+      <img class="tc-hero-img" src="../assets/img/hero-fps.png" alt="Gráfico ascendente representando ganho de FPS">
+
+      <p>Nem toda configuração gráfica pesa igual no desempenho. Algumas custam muito FPS e quase não mudam a aparência do jogo — são essas que valem a pena baixar primeiro.</p>
+
+      <h2>As que mais impactam o FPS (baixe primeiro)</h2>
+      <ul>
+        <li><strong>Sombras</strong>: sombras dinâmicas de alta qualidade são caríssimas pra placa de vídeo processar. Reduzir de "Ultra" pra "Alto" ou "Médio" quase não muda a aparência, mas libera bastante desempenho</li>
+        <li><strong>Anti-aliasing</strong>: suaviza bordas serrilhadas, mas em telas de resolução alta o efeito é sutil. TAA ou FXAA custam bem menos que MSAA em qualidade alta</li>
+        <li><strong>Reflexos e ray tracing</strong>: visualmente impressionantes, mas os que mais consomem GPU de longe. Só vale manter ligado se sua placa de vídeo tiver folga real de desempenho</li>
+      </ul>
+
+      <h2>As que quase não afetam o FPS (pode manter altas)</h2>
+      <ul>
+        <li><strong>Qualidade de textura</strong>: depende mais de memória de vídeo (VRAM) do que de poder de processamento — se sua placa tem VRAM de sobra, pode manter em Alto sem medo</li>
+        <li><strong>Distância de desenho de objetos pequenos</strong>: geralmente barato, ajuda a manter o cenário bonito de longe</li>
+      </ul>
+
+      <h2>Recursos que valem a pena ativar</h2>
+      <p>Tecnologias de upscaling como o NVIDIA DLSS, AMD FSR ou Intel XeSS geram frames com resolução menor e depois "reconstroem" a imagem — na prática, isso pode dar um ganho grande de FPS com perda de qualidade bem pequena, principalmente no modo "Qualidade" desses recursos.</p>
+
+      <h2>Ajustes fora do jogo</h2>
+      <ul>
+        <li>No painel da sua placa de vídeo (NVIDIA ou AMD), ative o modo de desempenho máximo</li>
+        <li>Desligue o V-Sync se estiver usando um monitor com taxa de atualização alta e G-Sync/FreeSync — ele pode adicionar input lag desnecessário</li>
+        <li>Ative o "Low Latency Mode" (NVIDIA) ou equivalente (AMD Anti-Lag), que reduz a distância entre seu comando e a resposta na tela</li>
+      </ul>
+
+      <h2>O método prático</h2>
+      <p>Comece com tudo em "Alto", jogue uma sessão testando o FPS (o próprio jogo ou ferramentas como o MSI Afterburner mostram isso na tela), e vá baixando uma configuração de cada vez, começando pelas sombras e reflexos, até achar o equilíbrio ideal pro seu hardware.</p>
+    </div>
+  </section>
+
+  <a class="tc-float-banner" href="mods-essenciais-jogos-classicos.html" id="tc-banner-link">
+    <button class="tc-float-close" id="tc-banner-close" aria-label="fechar">×</button>
+    <img src="../assets/img/hero-mods.png" alt="Mods essenciais pra revitalizar jogos clássicos" style="border-radius:18px;">
+  </a>
+
+  <footer id="tc-footer"><div class="tc-container">&gt;_ tela cheia — dicas de windows e jogos</div></footer>
+  <script src="../assets/js/main.js"></script>
+  <script>
+    document.getElementById('tc-banner-close').addEventListener('click', function (e) {
+      e.preventDefault();
+      document.getElementById('tc-banner-link').style.display = 'none';
+    });
+  </script>
+</body>
+</html>

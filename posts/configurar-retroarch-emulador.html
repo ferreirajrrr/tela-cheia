@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RetroArch: como configurar seu primeiro emulador com segurança — Tela Cheia</title>
+  <meta name="description" content="Guia pra instalar e configurar o RetroArch, o frontend de emulação mais popular, de forma segura e legal.">
+  <link rel="icon" href="../assets/img/favicon.ico">
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/img/favicon-32.png">
+  <link rel="apple-touch-icon" href="../assets/img/favicon-180.png">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="RetroArch: como configurar seu primeiro emulador com segurança">
+  <meta property="og:description" content="Guia pra instalar e configurar o RetroArch, o frontend de emulação mais popular, de forma segura e legal.">
+  <meta property="og:image" content="../assets/img/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+  <header id="tc-header">
+    <div class="tc-container">
+      <a href="../index.html" id="tc-logo">&gt;_<span id="tc-cursor">|</span> tela cheia</a>
+      <nav id="tc-nav">
+        <a href="../index.html">início</a>
+        <a href="../windows.html">windows</a>
+        <a href="../jogos.html" class="active">jogos</a>
+      </nav>
+      <div style="display:flex; align-items:center; gap:10px;">
+        <div id="tc-ip">seu ip: carregando...</div>
+        <button id="tc-theme-btn">modo claro</button>
+      </div>
+    </div>
+  </header>
+
+  <section id="tc-post">
+    <div class="tc-container">
+      <a class="tc-back-link" href="../jogos.html">&lt; voltar pra jogos</a>
+      <p class="tc-post-meta">jogos · download · clássicos · 5 min de leitura</p>
+      <h1>RetroArch: como configurar seu primeiro emulador com segurança</h1>
+      <img class="tc-hero-img" src="../assets/img/hero-retroarch.png" alt="Ilustração de um controle de videogame estilizado">
+
+      <p>O RetroArch não é bem um emulador — é um "frontend" que reúne vários emuladores (chamados de núcleos, ou cores) numa interface só. Em vez de instalar um programa separado pra cada console antigo, você instala o RetroArch uma vez e adiciona os núcleos que quiser: SNES, Mega Drive, PS1, Game Boy Advance, e por aí vai.</p>
+
+      <h2>1. Baixe direto do site oficial</h2>
+      <p>Evite baixar de sites terceiros. A fonte oficial e segura é <a class="tc-inline-link" href="https://www.retroarch.com/" target="_blank" rel="noopener">retroarch.com</a>, que também está disponível na Steam. Escolha a versão Stable (estável) — a Nightly é voltada pra quem testa recursos em desenvolvimento.</p>
+
+      <h2>2. Instale os núcleos que quiser</h2>
+      <ul>
+        <li>Abra o RetroArch e vá em "Online Updater" &gt; "Core Downloader"</li>
+        <li>Procure o console que quer emular na lista (ex: Snes9x pra Super Nintendo, Genesis Plus GX pra Mega Drive)</li>
+        <li>Toque no núcleo desejado pra baixar e instalar automaticamente</li>
+      </ul>
+
+      <h2>3. Sobre BIOS e ROMs (a parte legal)</h2>
+      <p>Alguns núcleos precisam de arquivos de BIOS do console original pra funcionar direito. A forma legal de conseguir isso é extraindo a BIOS do seu próprio console físico — não de sites de terceiros. O mesmo vale pra ROMs: a lei de direitos autorais trata jogos como qualquer outra obra protegida, então o caminho seguro é usar backups de jogos que você já possui fisicamente, ou títulos homebrew e freeware feitos justamente pra rodar livremente em emuladores.</p>
+
+      <h2>4. Adicione seus jogos</h2>
+      <ul>
+        <li>Crie uma pasta organizada no seu PC pra guardar os arquivos de jogo</li>
+        <li>No menu do RetroArch, vá em "Carregar Conteúdo" &gt; "Scan Directory" e aponte pra essa pasta</li>
+        <li>O RetroArch escaneia e organiza automaticamente por console</li>
+      </ul>
+
+      <h2>5. Configure o controle</h2>
+      <p>Vá em Configurações &gt; Entradas, conecte seu controle (com fio ou Bluetooth) e mapeie os botões conforme o layout do console que está emulando.</p>
+
+      <p class="tc-source-note">Guia baseado em documentação e tutoriais da comunidade RetroArch/libretro. Consulte sempre o <a class="tc-inline-link" href="https://www.retroarch.com/" target="_blank" rel="noopener">site oficial</a> pra downloads seguros.</p>
+    </div>
+  </section>
+
+  <a class="tc-float-banner" href="configuracoes-graficas-fps.html" id="tc-banner-link">
+    <button class="tc-float-close" id="tc-banner-close" aria-label="fechar">×</button>
+    <img src="../assets/img/hero-fps.png" alt="Configurações gráficas pra ganhar FPS sem perder qualidade" style="border-radius:18px;">
+  </a>
+
+  <footer id="tc-footer"><div class="tc-container">&gt;_ tela cheia — dicas de windows e jogos</div></footer>
+  <script src="../assets/js/main.js"></script>
+  <script>
+    document.getElementById('tc-banner-close').addEventListener('click', function (e) {
+      e.preventDefault();
+      document.getElementById('tc-banner-link').style.display = 'none';
+    });
+  </script>
+</body>
+</html>

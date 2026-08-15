@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Como fazer backup automático dos seus arquivos no Windows — Tela Cheia</title>
+  <meta name="description" content="Configure o backup automático no Windows em poucos minutos, sem instalar programa nenhum.">
+  <link rel="icon" href="../assets/img/favicon.ico">
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/img/favicon-32.png">
+  <link rel="apple-touch-icon" href="../assets/img/favicon-180.png">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Como fazer backup automático dos seus arquivos no Windows">
+  <meta property="og:description" content="Configure o backup automático no Windows em poucos minutos, sem instalar programa nenhum.">
+  <meta property="og:image" content="../assets/img/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+  <header id="tc-header">
+    <div class="tc-container">
+      <a href="../index.html" id="tc-logo">&gt;_<span id="tc-cursor">|</span> tela cheia</a>
+      <nav id="tc-nav">
+        <a href="../index.html">início</a>
+        <a href="../windows.html" class="active">windows</a>
+        <a href="../jogos.html">jogos</a>
+      </nav>
+      <div style="display:flex; align-items:center; gap:10px;">
+        <div id="tc-ip">seu ip: carregando...</div>
+        <button id="tc-theme-btn">modo claro</button>
+      </div>
+    </div>
+  </header>
+
+  <section id="tc-post">
+    <div class="tc-container">
+      <a class="tc-back-link" href="../windows.html">&lt; voltar pra windows</a>
+      <p class="tc-post-meta">windows · tutorial · 4 min de leitura</p>
+      <h1>Como fazer backup automático dos seus arquivos no Windows</h1>
+      <img class="tc-hero-img" src="../assets/img/hero-backup.png" alt="Ilustração de uma nuvem com seta de upload representando backup automático">
+
+      <p>Perder arquivos por causa de um HD que falhou ou uma formatação sem aviso é bem mais comum do que deveria. A boa notícia é que o Windows já vem com uma ferramenta de backup automático nativa, sem precisar instalar nada de terceiros.</p>
+
+      <h2>Opção 1: Histórico de Arquivos (backup local, em HD externo)</h2>
+      <ul>
+        <li>Conecte um HD externo ou pendrive com espaço suficiente</li>
+        <li>Vá em Configurações &gt; Sistema &gt; Armazenamento &gt; Opções de armazenamento avançadas &gt; Histórico de Arquivos</li>
+        <li>Selecione a unidade externa e ative "Fazer backup automaticamente dos meus arquivos"</li>
+        <li>Escolha a frequência (o padrão é a cada hora, o que já é bem seguro)</li>
+      </ul>
+      <p>Essa opção salva versões dos seus arquivos ao longo do tempo, então dá até pra recuperar uma versão anterior de um documento, não só o arquivo mais recente.</p>
+
+      <h2>Opção 2: OneDrive (backup automático na nuvem)</h2>
+      <ul>
+        <li>Abra o OneDrive (já vem instalado no Windows) e faça login com sua conta Microsoft</li>
+        <li>Nas configurações do OneDrive, vá em "Backup" e escolha as pastas que quer sincronizar (Área de Trabalho, Documentos, Imagens são as mais comuns)</li>
+        <li>A partir daí, qualquer alteração nesses arquivos sobe pra nuvem automaticamente</li>
+      </ul>
+      <p>A conta gratuita do OneDrive vem com 5 GB, o que é pouco pra muita coisa, mas já cobre documentos importantes. Se precisar de mais espaço, dá pra assinar um plano pago.</p>
+
+      <h2>Qual escolher?</h2>
+      <p>O ideal, na real, é usar os dois: Histórico de Arquivos pra um backup local rápido de recuperar, e OneDrive (ou outro serviço de nuvem) pra ter uma cópia fora de casa, protegida mesmo se o PC inteiro for perdido, roubado ou danificado.</p>
+
+      <h2>Dica extra</h2>
+      <p>Depois de configurar, faça um teste: delete um arquivo de propósito (algo sem importância) e tente recuperá-lo pelo backup. Assim você confirma que está tudo funcionando antes de precisar de verdade.</p>
+    </div>
+  </section>
+
+  <a class="tc-float-banner" href="pc-travando-ao-abrir-programas.html" id="tc-banner-link">
+    <button class="tc-float-close" id="tc-banner-close" aria-label="fechar">×</button>
+    <img src="../assets/img/hero-erro-pc.png" alt="PC travando ao abrir programas: 5 causas comuns e como resolver" style="border-radius:18px;">
+  </a>
+
+  <footer id="tc-footer"><div class="tc-container">&gt;_ tela cheia — dicas de windows e jogos</div></footer>
+  <script src="../assets/js/main.js"></script>
+  <script>
+    document.getElementById('tc-banner-close').addEventListener('click', function (e) {
+      e.preventDefault();
+      document.getElementById('tc-banner-link').style.display = 'none';
+    });
+  </script>
+</body>
+</html>

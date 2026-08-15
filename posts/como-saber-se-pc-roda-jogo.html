@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Como saber se seu PC roda um jogo antes de comprar — Tela Cheia</title>
+  <meta name="description" content="Passo a passo pra checar se seu PC atende aos requisitos de um jogo antes de comprar.">
+  <link rel="icon" href="../assets/img/favicon.ico">
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/img/favicon-32.png">
+  <link rel="apple-touch-icon" href="../assets/img/favicon-180.png">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Como saber se seu PC roda um jogo antes de comprar">
+  <meta property="og:description" content="Passo a passo pra checar se seu PC atende aos requisitos de um jogo antes de comprar.">
+  <meta property="og:image" content="../assets/img/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+  <header id="tc-header">
+    <div class="tc-container">
+      <a href="../index.html" id="tc-logo">&gt;_<span id="tc-cursor">|</span> tela cheia</a>
+      <nav id="tc-nav">
+        <a href="../index.html">início</a>
+        <a href="../windows.html">windows</a>
+        <a href="../jogos.html" class="active">jogos</a>
+      </nav>
+      <div style="display:flex; align-items:center; gap:10px;">
+        <div id="tc-ip">seu ip: carregando...</div>
+        <button id="tc-theme-btn">modo claro</button>
+      </div>
+    </div>
+  </header>
+
+  <section id="tc-post">
+    <div class="tc-container">
+      <a class="tc-back-link" href="../jogos.html">&lt; voltar pra jogos</a>
+      <p class="tc-post-meta">jogos · tutorial · 3 min de leitura</p>
+      <h1>Como saber se seu PC roda um jogo antes de comprar</h1>
+      <img class="tc-hero-img" src="../assets/img/hero-requisitos.png" alt="Ilustração de uma lista de verificação de requisitos de sistema">
+
+      <p>Nada pior do que comprar um jogo animado e descobrir que ele mal abre no seu PC. Antes de finalizar a compra, vale gastar 5 minutinhos verificando a compatibilidade.</p>
+
+      <h2>1. Confira os requisitos na própria loja</h2>
+      <p>Steam, Epic Games e a maioria das lojas digitais mostram os requisitos mínimos e recomendados na página do jogo, geralmente na seção "Requisitos de sistema". Anote o processador, placa de vídeo e quantidade de RAM pedidos.</p>
+
+      <h2>2. Descubra as especificações do seu PC</h2>
+      <p>No Windows, pressione Win + Pause/Break, ou vá em Configurações &gt; Sistema &gt; Sobre. Ali você vê processador e RAM. Pra placa de vídeo, abra o Gerenciador de Dispositivos e procure em "Adaptadores de vídeo".</p>
+
+      <h2>3. Compare item por item</h2>
+      <ul>
+        <li><strong>Requisito mínimo</strong>: o jogo roda, mas geralmente com gráficos baixos e talvez travando em cenas mais pesadas</li>
+        <li><strong>Requisito recomendado</strong>: uma experiência mais estável, com configurações médias/altas</li>
+      </ul>
+      <p>Se seu PC fica abaixo até do mínimo em algum item importante (principalmente placa de vídeo ou RAM), é bem provável que o jogo não rode de forma jogável.</p>
+
+      <h2>4. Use ferramentas de verificação automática</h2>
+      <p>Sites como o Can You Run It fazem essa comparação automaticamente: eles escaneiam seu hardware (com sua permissão) e comparam direto com os requisitos do jogo escolhido, economizando o trabalho manual.</p>
+
+      <h2>5. Fique de olho nos jogos com demo</h2>
+      <p>Quando disponível, uma demo gratuita é o teste mais confiável de todos — nada substitui rodar o jogo de verdade na sua própria máquina antes de decidir comprar a versão completa.</p>
+    </div>
+  </section>
+
+  <a class="tc-float-banner" href="configurar-retroarch-emulador.html" id="tc-banner-link">
+    <button class="tc-float-close" id="tc-banner-close" aria-label="fechar">×</button>
+    <img src="../assets/img/hero-retroarch.png" alt="RetroArch: como configurar seu primeiro emulador com segurança" style="border-radius:18px;">
+  </a>
+
+  <footer id="tc-footer"><div class="tc-container">&gt;_ tela cheia — dicas de windows e jogos</div></footer>
+  <script src="../assets/js/main.js"></script>
+  <script>
+    document.getElementById('tc-banner-close').addEventListener('click', function (e) {
+      e.preventDefault();
+      document.getElementById('tc-banner-link').style.display = 'none';
+    });
+  </script>
+</body>
+</html>
