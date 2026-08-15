@@ -36,6 +36,12 @@
     </div>
   </header>
 
+  <div id="tc-ticker">
+    <div class="tc-container">
+      <div class="tc-ticker-track" id="tc-ticker-track"></div>
+    </div>
+  </div>
+
   <section id="tc-hero">
     <div class="tc-pixel" style="left: 6%; animation-delay: 0s;"></div>
     <div class="tc-pixel" style="left: 20%; animation-delay: 1.3s;"></div>
@@ -51,6 +57,12 @@
     <div id="tc-scanline"></div>
   </section>
 
+  <section id="tc-featured">
+    <div class="tc-container">
+      <a class="tc-featured-card" id="tc-featured-card" href="#"></a>
+    </div>
+  </section>
+
   <section id="tc-categories">
     <div class="tc-container">
       <a class="tc-cat-card" href="windows.html">
@@ -64,44 +76,29 @@
     </div>
   </section>
 
-  <section id="tc-articles">
+  <section id="tc-hub">
     <div class="tc-container">
-      <a class="tc-article" href="posts/como-saber-se-pc-roda-jogo.html" style="text-decoration:none;">
-        <div>
-          <p class="title">Como saber se seu PC roda um jogo antes de comprar</p>
-          <p class="meta">jogos · tutorial</p>
+      <div class="tc-hub-bar">
+        <div class="tc-tabs">
+          <button class="tc-tab-btn is-active" data-tab="recentes">recentes</button>
+          <button class="tc-tab-btn" data-tab="destaques">destaques</button>
         </div>
-        <span class="tc-tag tag-tutorial">.tutorial</span>
-      </a>
-      <a class="tc-article" href="posts/windows-10-ou-11.html" style="text-decoration:none;">
-        <div>
-          <p class="title">Windows 10 ou 11: qual instalar em 2026</p>
-          <p class="meta">windows · comparativo</p>
+        <div class="tc-search">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          <input type="text" id="tc-search-input" placeholder="buscar post...">
         </div>
-        <span class="tc-tag tag-tutorial">.tutorial</span>
-      </a>
-      <a class="tc-article" href="posts/configurar-retroarch-emulador.html" style="text-decoration:none;">
-        <div>
-          <p class="title">RetroArch: como configurar seu primeiro emulador com segurança</p>
-          <p class="meta">jogos · clássicos</p>
-        </div>
-        <span class="tc-tag tag-download">.download</span>
-      </a>
-      <a class="tc-article" href="posts/elden-ring-tarnished-edition-switch2.html" style="text-decoration:none;">
-        <div>
-          <p class="title">Elden Ring: Tarnished Edition chega ao Switch 2 em 28 de agosto</p>
-          <p class="meta">jogos · lançamento</p>
-        </div>
-        <span class="tc-tag tag-download">.news</span>
-      </a>
-      <a class="tc-article" href="posts/otimizar-windows-11.html" style="text-decoration:none;">
-        <div>
-          <p class="title">Turbine seu Windows: 8 ajustes nativos pra deixar seu PC mais rápido</p>
-          <p class="meta">windows · tutorial</p>
-        </div>
-        <span class="tc-tag tag-tutorial">.tutorial</span>
-      </a>
+      </div>
+      <div class="tc-chips">
+        <button class="tc-chip is-active" data-cat="todos">todos</button>
+        <button class="tc-chip" data-cat="windows">windows</button>
+        <button class="tc-chip" data-cat="jogos">jogos</button>
+      </div>
     </div>
+  </section>
+
+  <section id="tc-articles">
+    <div class="tc-container" id="tc-article-grid"></div>
+    <div class="tc-container"><p class="tc-empty-search" id="tc-empty-search">$ nenhum resultado encontrado</p></div>
     <div class="tc-container" style="padding-bottom:24px; display:flex; gap:16px; font-family:'JetBrains Mono',monospace; font-size:13px;">
       <a href="windows.html" style="color:var(--accent-green); text-decoration:none;">ver todos de windows &gt;_</a>
       <a href="jogos.html" style="color:var(--accent-green); text-decoration:none;">ver todos de jogos &gt;_</a>
@@ -130,7 +127,10 @@
     <div class="tc-container">&gt;_ tela cheia — dicas de windows e jogos</div>
   </footer>
 
+  <button id="tc-top-btn" aria-label="voltar ao topo">↑</button>
+
   <script src="assets/js/main.js"></script>
   <script src="assets/js/checker.js"></script>
+  <script src="assets/js/home.js"></script>
 </body>
 </html>
