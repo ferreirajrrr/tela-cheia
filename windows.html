@@ -51,35 +51,33 @@
     <div id="tc-scanline"></div>
   </section>
 
-  <!--
-    A partir daqui é só ir colando blocos ".tc-article" (veja o exemplo
-    comentado abaixo) dentro de uma section#tc-articles, e remover a
-    section#tc-empty quando o primeiro post entrar.
-
-    <section id="tc-articles">
-      <div class="tc-container">
-        <div class="tc-article">
-          <div>
-            <p class="title">Título do post</p>
-            <p class="meta">windows · tipo do conteúdo</p>
-          </div>
-          <span class="tc-tag tag-tutorial">.tutorial</span>
-        </div>
-      </div>
-    </section>
-  -->
-
-  <section id="tc-empty">
+  <section id="tc-articles">
     <div class="tc-container">
-      <p class="mono">$ ls windows/</p>
-      <p class="msg">ainda sem posts por aqui. volte em breve.</p>
+      <a class="tc-article" href="posts/otimizar-windows-11.html" style="text-decoration:none;">
+        <div>
+          <p class="title">Turbine seu Windows: 8 ajustes nativos pra deixar seu PC mais rápido</p>
+          <p class="meta">windows · tutorial</p>
+        </div>
+        <span class="tc-tag tag-tutorial">.tutorial</span>
+      </a>
     </div>
   </section>
+
+  <a class="tc-float-banner" href="posts/elden-ring-tarnished-edition-switch2.html" id="tc-banner-link">
+    <button class="tc-float-close" id="tc-banner-close" aria-label="fechar">×</button>
+    <img src="assets/img/banner-jogos.png" alt="Elden Ring Tarnished Edition chega ao Switch 2 em 28 de agosto">
+  </a>
 
   <footer id="tc-footer">
     <div class="tc-container">&gt;_ tela cheia — dicas de windows e jogos</div>
   </footer>
 
   <script src="assets/js/main.js"></script>
+  <script>
+    document.getElementById('tc-banner-close').addEventListener('click', function (e) {
+      e.preventDefault();
+      document.getElementById('tc-banner-link').style.display = 'none';
+    });
+  </script>
 </body>
 </html>
