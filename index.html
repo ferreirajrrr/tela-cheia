@@ -3,16 +3,16 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Tela Cheia — Dicas de Windows e Jogos</title>
-  <meta name="description" content="Dicas testadas de Windows, lançamentos e o melhor dos jogos clássicos com emuladores confiáveis.">
+  <title>Tela Cheia — Dicas de Windows, Jogos e Desempenho</title>
+  <meta name="description" content="Tutoriais práticos para Windows, análises dos maiores lançamentos e guias de emuladores confiáveis para rodar seus jogos com alto desempenho.">
 
   <link rel="icon" href="assets/img/favicon.ico">
   <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
   <link rel="apple-touch-icon" href="assets/img/favicon-180.png">
 
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Tela Cheia">
-  <meta property="og:description" content="Seu PC rápido, seu jogo rodando redondo.">
+  <meta property="og:title" content="Tela Cheia — Seu PC rápido, seu jogo no máximo">
+  <meta property="og:description" content="Tutoriais práticos de Windows, lançamentos e guias de jogos com foco em desempenho.">
   <meta property="og:image" content="assets/img/og-image.png">
   <meta name="twitter:card" content="summary_large_image">
 
@@ -57,13 +57,13 @@
     <div class="tc-pixel cyan" style="left: 90%; animation-delay: 2s;"></div>
 
     <div class="tc-container">
-      <p class="prompt">$ bem-vindo // tc_system_v2.6</p>
-      <h1 class="tc-display-xl">Seu PC Rápido, Seu Jogo Rodando Redondo</h1>
-      <p class="desc">Dicas testadas de Windows, lançamentos de peso, e o melhor dos jogos clássicos com emuladores confiáveis.</p>
+      <p class="prompt">$ bem-vindo // portal_tela_cheia_v2.6</p>
+      <h1 class="tc-display-xl">Seu PC sem travamentos, seu jogo rodando no máximo</h1>
+      <p class="desc">Dicas práticas para otimizar o Windows, análises dos maiores lançamentos e guias dos melhores jogos clássicos em emuladores confiáveis.</p>
       
       <div class="tc-hero-actions">
-        <a href="#tc-hub" class="tc-btn-primary">Explorar Guia &gt;_</a>
-        <a href="#tc-checker" class="tc-btn-secondary">Benchmark PC &gt;</a>
+        <a href="#tc-hub" class="tc-btn-primary">Explorar Conteúdos &gt;_</a>
+        <a href="#tc-checker" class="tc-btn-secondary">Testar Meu PC &gt;</a>
       </div>
     </div>
     <div id="tc-scanline"></div>
@@ -84,7 +84,7 @@
           </span> 
           Windows
         </div>
-        <p class="tc-cat-sub">// desempenho, otimização, drivers</p>
+        <p class="tc-cat-sub">// Desempenho, ajustes nativos e correção de erros</p>
       </a>
       <a class="tc-cat-card tc-cyber-card tc-reveal" href="jogos.html">
         <div class="tc-cat-title">
@@ -93,7 +93,7 @@
           </span> 
           Jogos
         </div>
-        <p class="tc-cat-sub">// lançamentos, emuladores, fps</p>
+        <p class="tc-cat-sub">// Lançamentos, otimização de FPS e emuladores</p>
       </a>
     </div>
   </section>
@@ -107,7 +107,7 @@
         </div>
         <div class="tc-search">
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
-          <input type="text" id="tc-search-input" placeholder="buscar post ou tutorial...">
+          <input type="text" id="tc-search-input" placeholder="O que você quer otimizar ou jogar hoje?">
         </div>
       </div>
       <div class="tc-chips">
@@ -120,7 +120,7 @@
 
   <section id="tc-articles">
     <div class="tc-container" id="tc-article-grid"></div>
-    <div class="tc-container"><p class="tc-empty-search" id="tc-empty-search">$ nenhum resultado encontrado no sistema</p></div>
+    <div class="tc-container"><p class="tc-empty-search" id="tc-empty-search">$ Nenhum resultado encontrado para a busca.</p></div>
     <div class="tc-container" style="padding-bottom:24px; display:flex; gap:20px; font-family:'JetBrains Mono',monospace; font-size:13px;">
       <a href="windows.html" style="color:var(--accent-cyan); text-decoration:none;">ver todos de windows &gt;_</a>
       <a href="jogos.html" style="color:var(--accent-cyan); text-decoration:none;">ver todos de jogos &gt;_</a>
@@ -133,7 +133,7 @@
         <div class="tc-checker-header">
           <h2 class="tc-checker-title">
             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
-            Simulador de Performance & Benchmark PC
+            Simulador de Desempenho & Benchmark PC
           </h2>
           <div class="tc-res-selector">
             <span>RESOLUÇÃO:</span>
@@ -143,28 +143,28 @@
           </div>
         </div>
 
-        <p class="hint">Verificação opcional de hardware e estimativa de FPS. Roda localmente no seu navegador sem enviar dados.</p>
-        <button id="tc-check-btn">&gt;_ CALCULAR DESEMPENHO</button>
+        <p class="hint">Teste rápido de hardware e estimativa de FPS. Processado localmente no seu navegador com total privacidade.</p>
+        <button id="tc-check-btn">&gt;_ TESTAR MEU PC AGORA</button>
         
         <div id="tc-result">
           <div class="tc-stats">
             <div class="tc-stat">
-              <p class="label">processador</p>
+              <p class="label">núcleos do processador</p>
               <p class="value" id="tc-cores">-</p>
             </div>
             <div class="tc-stat">
-              <p class="label">memória ram</p>
+              <p class="label">memória ram aprox.</p>
               <p class="value" id="tc-mem">-</p>
             </div>
             <div class="tc-stat">
-              <p class="label">faixa de rig</p>
+              <p class="label">faixa do seu pc</p>
               <p class="value" id="tc-tier" style="color:var(--accent-red);">-</p>
             </div>
           </div>
 
           <p class="tc-games-label">
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
-            ESTIMATIVA DE TAXA DE QUADROS (FPS):
+            DESEMPENHO ESTIMADO EM JOGOS (TAXA DE FPS):
           </p>
           <ul id="tc-games" class="tc-fps-list"></ul>
         </div>
@@ -174,8 +174,8 @@
 
   <footer id="tc-footer">
     <div class="tc-container">
-      <div>&gt;_ TELA CHEIA // GUIA DEFINITIVO PARA WINDOWS E JOGOS</div>
-      <div style="color:var(--text-muted);">2026 TELA CHEIA MEDIA INC.</div>
+      <div>&gt;_ TELA CHEIA // SEU GUIA DE DESEMPENHO EM WINDOWS E JOGOS</div>
+      <div style="color:var(--text-muted);">© 2026 TELA CHEIA. TODOS OS DIREITOS RESERVADOS.</div>
     </div>
   </footer>
 
@@ -184,14 +184,19 @@
   <script src="assets/js/main.js"></script>
   <script src="assets/js/checker.js"></script>
   <script src="assets/js/home.js"></script>
-  <button class="tc-ebook-tab" id="tc-ebook-tab">&gt;_ EBOOK GRÁTIS</button>
+  <button class="tc-ebook-tab" id="tc-ebook-tab">&gt;_ EBOOK GRATUITO</button>
 
   <div class="tc-ebook-overlay" id="tc-ebook-overlay">
     <div class="tc-ebook-modal">
       <button class="tc-ebook-close" id="tc-ebook-close" aria-label="fechar">×</button>
-      <p class="tc-ebook-tag">$ ebook grátis // checklist pc</p>
-      <h3>Checklist Tela Cheia — 20 Ajustes de FPS</h3>
-      <p class="desc">Deixe seu PC mais rápido e pronto pra jogar. Preencha seus dados e baixe agora sem nenhum custo.</p>
+      
+      <div style="text-align: center; margin-bottom: 16px;">
+        <img src="assets/img/ebook-cover.svg" alt="Capa Ebook Checklist 20 Ajustes de FPS" style="max-width: 170px; width: 100%; border-radius: 6px; box-shadow: 0 0 24px rgba(232, 53, 43, 0.4);">
+      </div>
+
+      <p class="tc-ebook-tag">$ ebook gratuito // guia prático</p>
+      <h3>Checklist Tela Cheia: 20 Ajustes para Deixar seu PC Voando</h3>
+      <p class="desc">Aprenda os melhores ajustes nativos para eliminar travamentos e ganhar mais FPS no Windows. Baixe agora gratuitamente.</p>
       <form class="tc-ebook-form" id="tc-ebook-form">
         <label for="tc-ebook-nome">nome</label>
         <input type="text" id="tc-ebook-nome" required placeholder="Seu nome">
@@ -199,13 +204,13 @@
         <input type="text" id="tc-ebook-sobrenome" placeholder="Seu sobrenome">
         <label for="tc-ebook-telefone">telefone</label>
         <input type="tel" id="tc-ebook-telefone" placeholder="(00) 00000-0000">
-        <label for="tc-ebook-email">email</label>
+        <label for="tc-ebook-email">e-mail</label>
         <input type="email" id="tc-ebook-email" required placeholder="seuemail@dominio.com">
         <label class="tc-consent">
           <input type="checkbox" required>
-          <span>Aceito receber contato do Tela Cheia por email/telefone e concordo com o uso desses dados só pra esse fim.</span>
+          <span>Concordo em receber conteúdos e novidades do Tela Cheia por e-mail e telefone.</span>
         </label>
-        <button type="submit" class="tc-ebook-submit" id="tc-ebook-submit-btn">BAIXAR EBOOK GRÁTIS</button>
+        <button type="submit" class="tc-ebook-submit" id="tc-ebook-submit-btn">BAIXAR EBOOK GRATUITO</button>
         <p class="tc-ebook-msg" id="tc-ebook-msg"></p>
       </form>
     </div>
