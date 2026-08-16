@@ -12,15 +12,15 @@
 
   <rect width="1200" height="675" fill="url(#bgGradBk)"/>
 
-  <!-- Shield & Data Security Concept -->
-  <g transform="translate(600, 230)" filter="url(#glowBk)">
-    <path d="M 0 -130 L 110 -70 L 110 40 C 110 120 0 170 0 170 C 0 170 -110 120 -110 40 L -110 -70 Z" fill="#141417" stroke="#00e5ff" stroke-width="3"/>
-    <path d="M -30 20 L 0 50 L 50 -20" fill="none" stroke="#00e5ff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Shield & Data Security Concept Artwork -->
+  <g transform="translate(600, 300)" filter="url(#glowBk)">
+    <path d="M 0 -150 L 130 -80 L 130 50 C 130 140 0 200 0 200 C 0 200 -130 140 -130 50 L -130 -80 Z" fill="#141417" stroke="#00e5ff" stroke-width="3.5"/>
+    <path d="M -35 25 L 0 60 L 60 -25" fill="none" stroke="#00e5ff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
   </g>
 
-  <!-- Typography Overlay -->
-  <rect x="60" y="470" width="1080" height="150" rx="6" fill="#141417" fill-opacity="0.85" stroke="#00e5ff" stroke-width="1.5"/>
-  <text x="90" y="515" font-family="'JetBrains Mono', monospace" font-size="14" fill="#00e5ff" letter-spacing="3">// TUTORIAL • SEGURANÇA DE DADOS</text>
-  <text x="90" y="565" font-family="'Bebas Neue', sans-serif" font-size="44" fill="#f5f5f0" letter-spacing="2">BACKUP AUTOMÁTICO NO WINDOWS COM SEGURANÇA</text>
-  <text x="90" y="598" font-family="'Inter', sans-serif" font-size="16" fill="#9c9c9e">Proteja seus jogos, savegames e arquivos importantes contra perdas inesperadas.</text>
+  <!-- HUD Reticles -->
+  <g stroke="#00e5ff" opacity="0.4" stroke-width="1.5">
+    <path d="M 40 40 L 100 40 M 40 40 L 40 100"/>
+    <path d="M 1160 40 L 1100 40 M 1160 40 L 1160 100"/>
+  </g>
 </svg>

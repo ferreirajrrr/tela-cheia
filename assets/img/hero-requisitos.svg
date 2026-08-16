@@ -12,16 +12,17 @@
 
   <rect width="1200" height="675" fill="url(#bgGradReq)"/>
 
-  <!-- GPU / Specs Graphic -->
-  <g transform="translate(600, 230)" filter="url(#glowReq)">
-    <rect x="-140" y="-90" width="280" height="180" rx="8" fill="#141417" stroke="#00e5ff" stroke-width="3"/>
-    <circle cx="-60" cy="0" r="45" stroke="#00e5ff" stroke-width="2.5" fill="none"/>
-    <circle cx="60" cy="0" r="45" stroke="#00e5ff" stroke-width="2.5" fill="none"/>
-    <text x="0" y="70" font-family="'JetBrains Mono', monospace" font-size="16" fill="#e8352b" text-anchor="middle">GPU CHECK // PASS</text>
+  <!-- GPU / Specs Graphic Artwork -->
+  <g transform="translate(600, 300)" filter="url(#glowReq)">
+    <rect x="-160" y="-110" width="320" height="220" rx="10" fill="#141417" stroke="#00e5ff" stroke-width="3.5"/>
+    <circle cx="-70" cy="0" r="55" stroke="#00e5ff" stroke-width="3" fill="none"/>
+    <circle cx="70" cy="0" r="55" stroke="#00e5ff" stroke-width="3" fill="none"/>
+    <text x="0" y="85" font-family="'JetBrains Mono', monospace" font-size="18" fill="#e8352b" text-anchor="middle">GPU CHECK // PASS</text>
   </g>
 
-  <rect x="60" y="470" width="1080" height="150" rx="6" fill="#141417" fill-opacity="0.85" stroke="#00e5ff" stroke-width="1.5"/>
-  <text x="90" y="515" font-family="'JetBrains Mono', monospace" font-size="14" fill="#00e5ff" letter-spacing="3">// TUTORIAL • REQUISITOS DE HARDWARE</text>
-  <text x="90" y="565" font-family="'Bebas Neue', sans-serif" font-size="44" fill="#f5f5f0" letter-spacing="2">COMO SABER SE O SEU PC RODA UM JOGO ANTES DE COMPRAR</text>
-  <text x="90" y="598" font-family="'Inter', sans-serif" font-size="16" fill="#9c9c9e">Evite reembolsos e frustrações descobrindo se seu hardware é compatível.</text>
+  <!-- HUD Reticles -->
+  <g stroke="#00e5ff" opacity="0.4" stroke-width="1.5">
+    <path d="M 40 40 L 100 40 M 40 40 L 40 100"/>
+    <path d="M 1160 40 L 1100 40 M 1160 40 L 1160 100"/>
+  </g>
 </svg>

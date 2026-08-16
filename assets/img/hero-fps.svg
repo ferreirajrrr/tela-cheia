@@ -12,19 +12,19 @@
 
   <rect width="1200" height="675" fill="url(#bgGradFps)"/>
 
-  <!-- FPS Crosshair Graphic -->
-  <g transform="translate(600, 230)" filter="url(#glowFps)">
-    <circle cx="0" cy="0" r="100" stroke="#e8352b" stroke-width="3" fill="none"/>
-    <circle cx="0" cy="0" r="60" stroke="#00e5ff" stroke-width="1.5" stroke-dasharray="6 4" fill="none"/>
-    <line x1="-120" y1="0" x2="-20" y2="0" stroke="#e8352b" stroke-width="3"/>
-    <line x1="20" y1="0" x2="120" y2="0" stroke="#e8352b" stroke-width="3"/>
-    <line x1="0" y1="-120" x2="0" y2="-20" stroke="#e8352b" stroke-width="3"/>
-    <line x1="0" y1="20" x2="0" y2="120" stroke="#e8352b" stroke-width="3"/>
-    <text x="0" y="-125" font-family="'JetBrains Mono', monospace" font-size="20" fill="#00e5ff" text-anchor="middle">240 FPS // ULTRA</text>
+  <!-- FPS Crosshair Graphic Artwork -->
+  <g transform="translate(600, 300)" filter="url(#glowFps)">
+    <circle cx="0" cy="0" r="130" stroke="#e8352b" stroke-width="3.5" fill="none"/>
+    <circle cx="0" cy="0" r="80" stroke="#00e5ff" stroke-width="2" stroke-dasharray="8 6" fill="none"/>
+    <line x1="-160" y1="0" x2="-25" y2="0" stroke="#e8352b" stroke-width="3.5"/>
+    <line x1="25" y1="0" x2="160" y2="0" stroke="#e8352b" stroke-width="3.5"/>
+    <line x1="0" y1="-160" x2="0" y2="-25" stroke="#e8352b" stroke-width="3.5"/>
+    <line x1="0" y1="25" x2="0" y2="160" stroke="#e8352b" stroke-width="3.5"/>
   </g>
 
-  <rect x="60" y="470" width="1080" height="150" rx="6" fill="#141417" fill-opacity="0.85" stroke="#e8352b" stroke-width="1.5"/>
-  <text x="90" y="515" font-family="'JetBrains Mono', monospace" font-size="14" fill="#e8352b" letter-spacing="3">// DICA DE PERFORMANCE • CONFIGURAÇÕES GRÁFICAS</text>
-  <text x="90" y="565" font-family="'Bebas Neue', sans-serif" font-size="44" fill="#f5f5f0" letter-spacing="2">CONFIGURAÇÕES GRÁFICAS: GANHE FPS SEM PERDER QUALIDADE</text>
-  <text x="90" y="598" font-family="'Inter', sans-serif" font-size="16" fill="#9c9c9e">Ajustes ideais de textura, sombras e antialiasing para máxima fluidez.</text>
+  <!-- HUD Reticles -->
+  <g stroke="#e8352b" opacity="0.4" stroke-width="1.5">
+    <path d="M 40 40 L 100 40 M 40 40 L 40 100"/>
+    <path d="M 1160 40 L 1100 40 M 1160 40 L 1160 100"/>
+  </g>
 </svg>

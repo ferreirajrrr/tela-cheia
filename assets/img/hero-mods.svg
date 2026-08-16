@@ -12,17 +12,18 @@
 
   <rect width="1200" height="675" fill="url(#bgGradMod)"/>
 
-  <!-- Code Cube / Mods Graphic -->
-  <g transform="translate(600, 230)" filter="url(#glowMod)">
-    <polygon points="0,-90 90,-40 90,60 0,110 -90,60 -90,-40" fill="#141417" stroke="#00e5ff" stroke-width="3"/>
-    <line x1="0" y1="-90" x2="0" y2="110" stroke="#00e5ff" stroke-width="2"/>
-    <line x1="0" y1="10" x2="90" y2="-40" stroke="#00e5ff" stroke-width="2"/>
-    <line x1="0" y1="10" x2="-90" y2="-40" stroke="#00e5ff" stroke-width="2"/>
-    <text x="0" y="-105" font-family="'JetBrains Mono', monospace" font-size="16" fill="#e8352b" text-anchor="middle">MOD_LOADER // ACTIVE</text>
+  <!-- Code Cube / Mods Graphic Artwork -->
+  <g transform="translate(600, 300)" filter="url(#glowMod)">
+    <polygon points="0,-120 120,-55 120,75 0,140 -120,75 -120,-55" fill="#141417" stroke="#00e5ff" stroke-width="3.5"/>
+    <line x1="0" y1="-120" x2="0" y2="140" stroke="#00e5ff" stroke-width="2.5"/>
+    <line x1="0" y1="10" x2="120" y2="-55" stroke="#00e5ff" stroke-width="2.5"/>
+    <line x1="0" y1="10" x2="-120" y2="-55" stroke="#00e5ff" stroke-width="2.5"/>
+    <text x="0" y="-135" font-family="'JetBrains Mono', monospace" font-size="18" fill="#e8352b" text-anchor="middle">MOD_LOADER // ACTIVE</text>
   </g>
 
-  <rect x="60" y="470" width="1080" height="150" rx="6" fill="#141417" fill-opacity="0.85" stroke="#00e5ff" stroke-width="1.5"/>
-  <text x="90" y="515" font-family="'JetBrains Mono', monospace" font-size="14" fill="#00e5ff" letter-spacing="3">// GUIA • CUSTOMIZAÇÃO & MODDING</text>
-  <text x="90" y="565" font-family="'Bebas Neue', sans-serif" font-size="44" fill="#f5f5f0" letter-spacing="2">MODS ESSENCIAIS PARA DAR VIDA NOVA AOS JOGOS CLÁSSICOS</text>
-  <text x="90" y="598" font-family="'Inter', sans-serif" font-size="16" fill="#9c9c9e">Melhorias gráficas, suporte a monitores ultrawide e correções de comunidade.</text>
+  <!-- HUD Reticles -->
+  <g stroke="#00e5ff" opacity="0.4" stroke-width="1.5">
+    <path d="M 40 40 L 100 40 M 40 40 L 40 100"/>
+    <path d="M 1160 40 L 1100 40 M 1160 40 L 1160 100"/>
+  </g>
 </svg>
