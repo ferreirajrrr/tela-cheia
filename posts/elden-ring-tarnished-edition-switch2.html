@@ -81,5 +81,35 @@
       document.getElementById('tc-banner-link').style.display = 'none';
     });
   </script>
+  <button class="tc-ebook-tab" id="tc-ebook-tab">&gt;_ ebook grátis</button>
+
+  <div class="tc-ebook-overlay" id="tc-ebook-overlay">
+    <div class="tc-ebook-modal">
+      <button class="tc-ebook-close" id="tc-ebook-close" aria-label="fechar">×</button>
+      <p class="tc-ebook-tag">$ ebook grátis</p>
+      <h3>Checklist Tela Cheia — 20 ajustes</h3>
+      <p class="desc">Deixe seu PC mais rápido e pronto pra jogar. Preencha seus dados e baixe agora, sem custo.</p>
+      <form class="tc-ebook-form" id="tc-ebook-form">
+        <label for="tc-ebook-nome">nome</label>
+        <input type="text" id="tc-ebook-nome" required>
+        <label for="tc-ebook-sobrenome">sobrenome</label>
+        <input type="text" id="tc-ebook-sobrenome">
+        <label for="tc-ebook-telefone">telefone</label>
+        <input type="tel" id="tc-ebook-telefone" placeholder="(00) 00000-0000">
+        <label for="tc-ebook-email">email</label>
+        <input type="email" id="tc-ebook-email" required>
+        <label class="tc-consent">
+          <input type="checkbox" required>
+          <span>Aceito receber contato do Tela Cheia por email/telefone e concordo com o uso desses dados só pra esse fim.</span>
+        </label>
+        <button type="submit" class="tc-ebook-submit" id="tc-ebook-submit-btn">baixar ebook grátis</button>
+        <p class="tc-ebook-msg" id="tc-ebook-msg"></p>
+      </form>
+    </div>
+  </div>
+
+  <script>window.TC_BASE="../";</script>
+  <script src="../assets/js/ebook.js"></script>
+
 </body>
 </html>
