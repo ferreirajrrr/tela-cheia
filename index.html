@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Tela Cheia — dicas de Windows e jogos</title>
+  <title>Tela Cheia — Dicas de Windows e Jogos</title>
   <meta name="description" content="Dicas testadas de Windows, lançamentos e o melhor dos jogos clássicos com emuladores confiáveis.">
 
   <link rel="icon" href="assets/img/favicon.ico">
@@ -16,21 +16,27 @@
   <meta property="og:image" content="assets/img/og-image.png">
   <meta name="twitter:card" content="summary_large_image">
 
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
 
   <header id="tc-header">
     <div class="tc-container">
-      <a href="index.html" id="tc-logo">&gt;_<span id="tc-cursor">|</span> tela cheia</a>
+      <a href="index.html" id="tc-logo">&gt;_<span class="tc-logo-accent">TELA</span>CHEIA<span id="tc-cursor">|</span></a>
+      
       <nav id="tc-nav">
         <a href="index.html" class="active">início</a>
         <a href="windows.html">windows</a>
         <a href="jogos.html">jogos</a>
       </nav>
-      <div style="display:flex; align-items:center; gap:10px;">
-        <div id="tc-ip">seu ip: carregando...</div>
+
+      <div class="tc-hud-status">
+        <div class="tc-hud-badge">
+          <span class="tc-pulse-dot"></span>
+          SYS_ONLINE
+        </div>
+        <div id="tc-ip">ip: carregando...</div>
         <button id="tc-theme-btn">modo claro</button>
       </div>
     </div>
@@ -44,34 +50,50 @@
 
   <section id="tc-hero">
     <div class="tc-pixel" style="left: 6%; animation-delay: 0s;"></div>
-    <div class="tc-pixel" style="left: 20%; animation-delay: 1.3s;"></div>
+    <div class="tc-pixel cyan" style="left: 20%; animation-delay: 1.3s;"></div>
     <div class="tc-pixel" style="left: 38%; animation-delay: 2.6s;"></div>
-    <div class="tc-pixel" style="left: 58%; animation-delay: 0.7s;"></div>
+    <div class="tc-pixel cyan" style="left: 58%; animation-delay: 0.7s;"></div>
     <div class="tc-pixel" style="left: 76%; animation-delay: 3.4s;"></div>
-    <div class="tc-pixel" style="left: 90%; animation-delay: 2s;"></div>
+    <div class="tc-pixel cyan" style="left: 90%; animation-delay: 2s;"></div>
+
     <div class="tc-container">
-      <p class="prompt">$ bem-vindo</p>
-      <h1>Seu PC rápido, seu jogo rodando redondo</h1>
-      <p class="desc">Dicas testadas de Windows, lançamentos, e o melhor dos jogos clássicos com emuladores confiáveis.</p>
+      <p class="prompt">$ bem-vindo // tc_system_v2.6</p>
+      <h1 class="tc-display-xl">Seu PC Rápido, Seu Jogo Rodando Redondo</h1>
+      <p class="desc">Dicas testadas de Windows, lançamentos de peso, e o melhor dos jogos clássicos com emuladores confiáveis.</p>
+      
+      <div class="tc-hero-actions">
+        <a href="#tc-hub" class="tc-btn-primary">Explorar Guia &gt;_</a>
+        <a href="#tc-checker" class="tc-btn-secondary">Benchmark PC &gt;</a>
+      </div>
     </div>
     <div id="tc-scanline"></div>
   </section>
 
   <section id="tc-featured">
     <div class="tc-container">
-      <a class="tc-featured-card" id="tc-featured-card" href="#"></a>
+      <a class="tc-featured-card tc-cyber-card tc-reveal" id="tc-featured-card" href="#"></a>
     </div>
   </section>
 
   <section id="tc-categories">
     <div class="tc-container">
-      <a class="tc-cat-card" href="windows.html">
-        <div class="tc-cat-title"><span class="dot"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="8" height="8"/><rect x="13" y="4" width="8" height="8"/><rect x="3" y="14" width="8" height="6"/><rect x="13" y="14" width="8" height="6"/></svg></span> Windows</div>
-        <p class="tc-cat-sub">desempenho, instalação, erros</p>
+      <a class="tc-cat-card tc-cyber-card tc-reveal" href="windows.html">
+        <div class="tc-cat-title">
+          <span class="dot">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="8" height="8"/><rect x="13" y="4" width="8" height="8"/><rect x="3" y="14" width="8" height="6"/><rect x="13" y="14" width="8" height="6"/></svg>
+          </span> 
+          Windows
+        </div>
+        <p class="tc-cat-sub">// desempenho, otimização, drivers</p>
       </a>
-      <a class="tc-cat-card" href="jogos.html">
-        <div class="tc-cat-title"><span class="dot"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 10c0-2.2 1.8-4 4-4h4c2.2 0 4 1.8 4 4v3c0 2.2-1.8 4-4 4h-.4c-.6 0-1.2-.3-1.6-.8l-.6-.8a2 2 0 0 0-3.2 0l-.6.8c-.4.5-1 .8-1.6.8H10c-2.2 0-4-1.8-4-4v-3z"/><path d="M9 10v3M7.5 11.5h3"/><circle cx="15.5" cy="9.5" r=".9" fill="currentColor" stroke="none"/><circle cx="17.5" cy="11.5" r=".9" fill="currentColor" stroke="none"/></svg></span> Jogos</div>
-        <p class="tc-cat-sub">lançamentos, clássicos, emuladores</p>
+      <a class="tc-cat-card tc-cyber-card tc-reveal" href="jogos.html">
+        <div class="tc-cat-title">
+          <span class="dot">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 10c0-2.2 1.8-4 4-4h4c2.2 0 4 1.8 4 4v3c0 2.2-1.8 4-4 4h-.4c-.6 0-1.2-.3-1.6-.8l-.6-.8a2 2 0 0 0-3.2 0l-.6.8c-.4.5-1 .8-1.6.8H10c-2.2 0-4-1.8-4-4v-3z"/><path d="M9 10v3M7.5 11.5h3"/><circle cx="15.5" cy="9.5" r=".9" fill="currentColor" stroke="none"/><circle cx="17.5" cy="11.5" r=".9" fill="currentColor" stroke="none"/></svg>
+          </span> 
+          Jogos
+        </div>
+        <p class="tc-cat-sub">// lançamentos, emuladores, fps</p>
       </a>
     </div>
   </section>
@@ -84,8 +106,8 @@
           <button class="tc-tab-btn" data-tab="destaques">destaques</button>
         </div>
         <div class="tc-search">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
-          <input type="text" id="tc-search-input" placeholder="buscar post...">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          <input type="text" id="tc-search-input" placeholder="buscar post ou tutorial...">
         </div>
       </div>
       <div class="tc-chips">
@@ -98,33 +120,63 @@
 
   <section id="tc-articles">
     <div class="tc-container" id="tc-article-grid"></div>
-    <div class="tc-container"><p class="tc-empty-search" id="tc-empty-search">$ nenhum resultado encontrado</p></div>
-    <div class="tc-container" style="padding-bottom:24px; display:flex; gap:16px; font-family:'JetBrains Mono',monospace; font-size:13px;">
-      <a href="windows.html" style="color:var(--accent-green); text-decoration:none;">ver todos de windows &gt;_</a>
-      <a href="jogos.html" style="color:var(--accent-green); text-decoration:none;">ver todos de jogos &gt;_</a>
+    <div class="tc-container"><p class="tc-empty-search" id="tc-empty-search">$ nenhum resultado encontrado no sistema</p></div>
+    <div class="tc-container" style="padding-bottom:24px; display:flex; gap:20px; font-family:'JetBrains Mono',monospace; font-size:13px;">
+      <a href="windows.html" style="color:var(--accent-cyan); text-decoration:none;">ver todos de windows &gt;_</a>
+      <a href="jogos.html" style="color:var(--accent-cyan); text-decoration:none;">ver todos de jogos &gt;_</a>
     </div>
   </section>
 
   <section id="tc-checker">
     <div class="tc-container">
-      <div class="tc-box">
-        <p class="hint">verificação opcional de compatibilidade, roda só quando você clica</p>
-        <button id="tc-check-btn">&gt;_ verificar meu pc</button>
+      <div class="tc-box tc-cyber-card tc-reveal">
+        <div class="tc-checker-header">
+          <h2 class="tc-checker-title">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+            Simulador de Performance & Benchmark PC
+          </h2>
+          <div class="tc-res-selector">
+            <span>RESOLUÇÃO:</span>
+            <button class="tc-res-btn is-active" data-res="1080p">1080P</button>
+            <button class="tc-res-btn" data-res="1440p">1440P</button>
+            <button class="tc-res-btn" data-res="4k">4K</button>
+          </div>
+        </div>
+
+        <p class="hint">Verificação opcional de hardware e estimativa de FPS. Roda localmente no seu navegador sem enviar dados.</p>
+        <button id="tc-check-btn">&gt;_ CALCULAR DESEMPENHO</button>
+        
         <div id="tc-result">
           <div class="tc-stats">
-            <div class="tc-stat"><p class="label">núcleos</p><p class="value" id="tc-cores">-</p></div>
-            <div class="tc-stat"><p class="label">memória aprox.</p><p class="value" id="tc-mem">-</p></div>
-            <div class="tc-stat"><p class="label">faixa</p><p class="value" id="tc-tier" style="color:var(--accent-green);">-</p></div>
+            <div class="tc-stat">
+              <p class="label">processador</p>
+              <p class="value" id="tc-cores">-</p>
+            </div>
+            <div class="tc-stat">
+              <p class="label">memória ram</p>
+              <p class="value" id="tc-mem">-</p>
+            </div>
+            <div class="tc-stat">
+              <p class="label">faixa de rig</p>
+              <p class="value" id="tc-tier" style="color:var(--accent-red);">-</p>
+            </div>
           </div>
-          <p class="tc-games-label">jogos compatíveis com sua faixa:</p>
-          <ul id="tc-games"></ul>
+
+          <p class="tc-games-label">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+            ESTIMATIVA DE TAXA DE QUADROS (FPS):
+          </p>
+          <ul id="tc-games" class="tc-fps-list"></ul>
         </div>
       </div>
     </div>
   </section>
 
   <footer id="tc-footer">
-    <div class="tc-container">&gt;_ tela cheia — dicas de windows e jogos</div>
+    <div class="tc-container">
+      <div>&gt;_ TELA CHEIA // GUIA DEFINITIVO PARA WINDOWS E JOGOS</div>
+      <div style="color:var(--text-muted);">2026 TELA CHEIA MEDIA INC.</div>
+    </div>
   </footer>
 
   <button id="tc-top-btn" aria-label="voltar ao topo">↑</button>
@@ -132,28 +184,28 @@
   <script src="assets/js/main.js"></script>
   <script src="assets/js/checker.js"></script>
   <script src="assets/js/home.js"></script>
-  <button class="tc-ebook-tab" id="tc-ebook-tab">&gt;_ ebook grátis</button>
+  <button class="tc-ebook-tab" id="tc-ebook-tab">&gt;_ EBOOK GRÁTIS</button>
 
   <div class="tc-ebook-overlay" id="tc-ebook-overlay">
     <div class="tc-ebook-modal">
       <button class="tc-ebook-close" id="tc-ebook-close" aria-label="fechar">×</button>
-      <p class="tc-ebook-tag">$ ebook grátis</p>
-      <h3>Checklist Tela Cheia — 20 ajustes</h3>
-      <p class="desc">Deixe seu PC mais rápido e pronto pra jogar. Preencha seus dados e baixe agora, sem custo.</p>
+      <p class="tc-ebook-tag">$ ebook grátis // checklist pc</p>
+      <h3>Checklist Tela Cheia — 20 Ajustes de FPS</h3>
+      <p class="desc">Deixe seu PC mais rápido e pronto pra jogar. Preencha seus dados e baixe agora sem nenhum custo.</p>
       <form class="tc-ebook-form" id="tc-ebook-form">
         <label for="tc-ebook-nome">nome</label>
-        <input type="text" id="tc-ebook-nome" required>
+        <input type="text" id="tc-ebook-nome" required placeholder="Seu nome">
         <label for="tc-ebook-sobrenome">sobrenome</label>
-        <input type="text" id="tc-ebook-sobrenome">
+        <input type="text" id="tc-ebook-sobrenome" placeholder="Seu sobrenome">
         <label for="tc-ebook-telefone">telefone</label>
         <input type="tel" id="tc-ebook-telefone" placeholder="(00) 00000-0000">
         <label for="tc-ebook-email">email</label>
-        <input type="email" id="tc-ebook-email" required>
+        <input type="email" id="tc-ebook-email" required placeholder="seuemail@dominio.com">
         <label class="tc-consent">
           <input type="checkbox" required>
           <span>Aceito receber contato do Tela Cheia por email/telefone e concordo com o uso desses dados só pra esse fim.</span>
         </label>
-        <button type="submit" class="tc-ebook-submit" id="tc-ebook-submit-btn">baixar ebook grátis</button>
+        <button type="submit" class="tc-ebook-submit" id="tc-ebook-submit-btn">BAIXAR EBOOK GRÁTIS</button>
         <p class="tc-ebook-msg" id="tc-ebook-msg"></p>
       </form>
     </div>

@@ -16,21 +16,25 @@
   <meta property="og:image" content="assets/img/og-image.png">
   <meta name="twitter:card" content="summary_large_image">
 
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
 
   <header id="tc-header">
     <div class="tc-container">
-      <a href="index.html" id="tc-logo">&gt;_<span id="tc-cursor">|</span> tela cheia</a>
+      <a href="index.html" id="tc-logo">&gt;_<span class="tc-logo-accent">TELA</span>CHEIA<span id="tc-cursor">|</span></a>
       <nav id="tc-nav">
         <a href="index.html">início</a>
         <a href="windows.html" class="active">windows</a>
         <a href="jogos.html">jogos</a>
       </nav>
-      <div style="display:flex; align-items:center; gap:10px;">
-        <div id="tc-ip">seu ip: carregando...</div>
+      <div class="tc-hud-status">
+        <div class="tc-hud-badge">
+          <span class="tc-pulse-dot"></span>
+          SYS_ONLINE
+        </div>
+        <div id="tc-ip">ip: carregando...</div>
         <button id="tc-theme-btn">modo claro</button>
       </div>
     </div>
@@ -38,46 +42,47 @@
 
   <section id="tc-hero">
     <div class="tc-pixel" style="left: 6%; animation-delay: 0s;"></div>
-    <div class="tc-pixel" style="left: 20%; animation-delay: 1.3s;"></div>
+    <div class="tc-pixel cyan" style="left: 20%; animation-delay: 1.3s;"></div>
     <div class="tc-pixel" style="left: 38%; animation-delay: 2.6s;"></div>
-    <div class="tc-pixel" style="left: 58%; animation-delay: 0.7s;"></div>
+    <div class="tc-pixel cyan" style="left: 58%; animation-delay: 0.7s;"></div>
     <div class="tc-pixel" style="left: 76%; animation-delay: 3.4s;"></div>
-    <div class="tc-pixel" style="left: 90%; animation-delay: 2s;"></div>
+    <div class="tc-pixel cyan" style="left: 90%; animation-delay: 2s;"></div>
+    
     <div class="tc-container">
-      <p class="prompt">$ cd windows</p>
-      <h1>Windows</h1>
-      <p class="desc">Desempenho, instalação, drivers e solução de erros.</p>
+      <p class="prompt">$ cd /windows // tc_directory</p>
+      <h1 class="tc-display-xl">Otimização Windows</h1>
+      <p class="desc">Dicas testadas de desempenho, otimização de sistema, drivers e solução de erros críticos no Windows 10 e 11.</p>
     </div>
     <div id="tc-scanline"></div>
   </section>
 
-  <section id="tc-articles">
+  <section id="tc-articles" style="padding-top: 48px;">
     <div class="tc-container">
-      <a class="tc-article" href="posts/otimizar-windows-11.html" style="text-decoration:none;">
+      <a class="tc-article tc-cyber-card tc-reveal" href="posts/otimizar-windows-11.html" style="text-decoration:none;">
         <div>
           <p class="title">Turbine seu Windows: 8 ajustes nativos pra deixar seu PC mais rápido</p>
-          <p class="meta">windows · tutorial</p>
+          <p class="meta">// windows • tutorial</p>
         </div>
         <span class="tc-tag tag-tutorial">.tutorial</span>
       </a>
-      <a class="tc-article" href="posts/windows-10-ou-11.html" style="text-decoration:none;">
+      <a class="tc-article tc-cyber-card tc-reveal" href="posts/windows-10-ou-11.html" style="text-decoration:none;">
         <div>
           <p class="title">Windows 10 ou 11: qual instalar em 2026</p>
-          <p class="meta">windows · comparativo</p>
+          <p class="meta">// windows • comparativo</p>
         </div>
         <span class="tc-tag tag-tutorial">.tutorial</span>
       </a>
-      <a class="tc-article" href="posts/backup-automatico-windows.html" style="text-decoration:none;">
+      <a class="tc-article tc-cyber-card tc-reveal" href="posts/backup-automatico-windows.html" style="text-decoration:none;">
         <div>
           <p class="title">Como fazer backup automático dos seus arquivos no Windows</p>
-          <p class="meta">windows · tutorial</p>
+          <p class="meta">// windows • tutorial</p>
         </div>
         <span class="tc-tag tag-tutorial">.tutorial</span>
       </a>
-      <a class="tc-article" href="posts/pc-travando-ao-abrir-programas.html" style="text-decoration:none;">
+      <a class="tc-article tc-cyber-card tc-reveal" href="posts/pc-travando-ao-abrir-programas.html" style="text-decoration:none;">
         <div>
           <p class="title">PC travando ao abrir programas: 5 causas comuns e como resolver</p>
-          <p class="meta">windows · dica</p>
+          <p class="meta">// windows • dica</p>
         </div>
         <span class="tc-tag tag-dica">.dica</span>
       </a>
@@ -90,8 +95,13 @@
   </a>
 
   <footer id="tc-footer">
-    <div class="tc-container">&gt;_ tela cheia — dicas de windows e jogos</div>
+    <div class="tc-container">
+      <div>&gt;_ TELA CHEIA // GUIA DEFINITIVO PARA WINDOWS E JOGOS</div>
+      <div style="color:var(--text-muted);">2026 TELA CHEIA MEDIA INC.</div>
+    </div>
   </footer>
+
+  <button id="tc-top-btn" aria-label="voltar ao topo">↑</button>
 
   <script src="assets/js/main.js"></script>
   <script>
@@ -99,29 +109,55 @@
       e.preventDefault();
       document.getElementById('tc-banner-link').style.display = 'none';
     });
+
+    // Animação de entrada dos cards
+    var els = document.querySelectorAll('.tc-reveal');
+    if ('IntersectionObserver' in window) {
+      var obs = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            obs.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.1 });
+      els.forEach(function (el) { obs.observe(el); });
+    } else {
+      els.forEach(function (el) { el.classList.add('is-visible'); });
+    }
+
+    var topBtn = document.getElementById('tc-top-btn');
+    if (topBtn) {
+      window.addEventListener('scroll', function () {
+        topBtn.classList.toggle('is-visible', window.scrollY > 400);
+      });
+      topBtn.addEventListener('click', function () {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+    }
   </script>
-  <button class="tc-ebook-tab" id="tc-ebook-tab">&gt;_ ebook grátis</button>
+  <button class="tc-ebook-tab" id="tc-ebook-tab">&gt;_ EBOOK GRÁTIS</button>
 
   <div class="tc-ebook-overlay" id="tc-ebook-overlay">
     <div class="tc-ebook-modal">
       <button class="tc-ebook-close" id="tc-ebook-close" aria-label="fechar">×</button>
-      <p class="tc-ebook-tag">$ ebook grátis</p>
-      <h3>Checklist Tela Cheia — 20 ajustes</h3>
-      <p class="desc">Deixe seu PC mais rápido e pronto pra jogar. Preencha seus dados e baixe agora, sem custo.</p>
+      <p class="tc-ebook-tag">$ ebook grátis // checklist pc</p>
+      <h3>Checklist Tela Cheia — 20 Ajustes</h3>
+      <p class="desc">Deixe seu PC mais rápido e pronto pra jogar. Preencha seus dados e baixe agora sem custo.</p>
       <form class="tc-ebook-form" id="tc-ebook-form">
         <label for="tc-ebook-nome">nome</label>
-        <input type="text" id="tc-ebook-nome" required>
+        <input type="text" id="tc-ebook-nome" required placeholder="Seu nome">
         <label for="tc-ebook-sobrenome">sobrenome</label>
-        <input type="text" id="tc-ebook-sobrenome">
+        <input type="text" id="tc-ebook-sobrenome" placeholder="Seu sobrenome">
         <label for="tc-ebook-telefone">telefone</label>
         <input type="tel" id="tc-ebook-telefone" placeholder="(00) 00000-0000">
         <label for="tc-ebook-email">email</label>
-        <input type="email" id="tc-ebook-email" required>
+        <input type="email" id="tc-ebook-email" required placeholder="seuemail@dominio.com">
         <label class="tc-consent">
           <input type="checkbox" required>
           <span>Aceito receber contato do Tela Cheia por email/telefone e concordo com o uso desses dados só pra esse fim.</span>
         </label>
-        <button type="submit" class="tc-ebook-submit" id="tc-ebook-submit-btn">baixar ebook grátis</button>
+        <button type="submit" class="tc-ebook-submit" id="tc-ebook-submit-btn">BAIXAR EBOOK GRÁTIS</button>
         <p class="tc-ebook-msg" id="tc-ebook-msg"></p>
       </form>
     </div>
